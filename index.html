@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; background:#eee; overflow:hidden; font-family:sans-serif;">
+  <h3>AIB-তে পড়লে কি সরাসরি ইঞ্জিনিয়ার হওয়া যাবে? ✈️</h3>
+  <p id="c" style="font-weight:bold;">ক্লিক: 0</p>
+  <button id="y" style="position:absolute; left:20%; top:40%; padding:15px; background:green; color:#fff; border-radius:10px; border:none; cursor:pointer;">হ্যাঁ</button>
+  <button onclick="alert('তোমার ভবিষ্যৎ অনেক আগেই অন্ধকার হয়ে আছে, AIB-র কোনো দোষ নেই! 💀')" style="position:absolute; left:60%; top:40%; padding:15px; background:red; color:#fff; border-radius:10px; border:none; cursor:pointer;">না</button>
+
+  <script>
+    let n=0; const b=document.getElementById('y');
+    const f=(e)=>{ if(e) e.preventDefault(); n++; document.getElementById('c').innerText="ক্লিক: "+n;
+      if(n>=100){alert("অভিনন্দন! তুমি ১০০ বার চেষ্টা করেছ! হ্যাঁ, তুমিই পারবে ইঞ্জিনিয়ার হতে। 🎉");n=0;return;}
+      b.style.left=Math.random()*80+"%"; b.style.top=Math.random()*80+"%"; };
+    b.addEventListener('touchstart',f); b.addEventListener('mouseover',f);
+  </script>
+</body>
+</html>
